@@ -1,0 +1,147 @@
+export interface SDG {
+  id: number;
+  title: string;
+  description: string;
+  officialUrl: string;
+  youtubeUrl: string;
+  memoryHint?: string; // Optional: 1-2 line mnemonic-style explanation
+}
+
+export const sdgs: SDG[] = [
+  {
+    id: 1,
+    title: "No Poverty",
+    description: "End poverty in all its forms everywhere.",
+    officialUrl: "https://sdgs.un.org/goals/goal1",
+    youtubeUrl: "https://www.youtube.com/watch?v=placeholder1",
+    memoryHint: "💰 Zero people below the poverty line\nThink: 1 goal → 0 poor",
+  },
+  {
+    id: 2,
+    title: "Zero Hunger",
+    description: "End hunger, achieve food security and improved nutrition and promote sustainable agriculture.",
+    officialUrl: "https://sdgs.un.org/goals/goal2",
+    youtubeUrl: "https://www.youtube.com/watch?v=placeholder2",
+    memoryHint: "🍽️ Two meals minimum for everyone\nThink: 2 = breakfast + dinner",
+  },
+  {
+    id: 3,
+    title: "Good Health and Well-being",
+    description: "Ensure healthy lives and promote well-being for all at all ages.",
+    officialUrl: "https://sdgs.un.org/goals/goal3",
+    youtubeUrl: "https://www.youtube.com/watch?v=placeholder3",
+    memoryHint: "❤️ 3 basics: body, mind, care\nThink: heartbeat + healthcare",
+  },
+  {
+    id: 4,
+    title: "Quality Education",
+    description: "Ensure inclusive and equitable quality education and promote lifelong learning opportunities for all.",
+    officialUrl: "https://sdgs.un.org/goals/goal4",
+    youtubeUrl: "https://www.youtube.com/watch?v=placeholder4",
+    memoryHint: "📘 4 years → foundation of learning\nThink: education builds futures",
+  },
+  {
+    id: 5,
+    title: "Gender Equality",
+    description: "Achieve gender equality and empower all women and girls.",
+    officialUrl: "https://sdgs.un.org/goals/goal5",
+    youtubeUrl: "https://www.youtube.com/watch?v=placeholder5",
+    memoryHint: "⚖️ 50–50 balance\nThink: equal rights, equal voice",
+  },
+  {
+    id: 6,
+    title: "Clean Water and Sanitation",
+    description: "Ensure availability and sustainable management of water and sanitation for all.",
+    officialUrl: "https://sdgs.un.org/goals/goal6",
+    youtubeUrl: "https://www.youtube.com/watch?v=placeholder6",
+    memoryHint: "💧 6 drops = safe water for life\nThink: water is survival",
+  },
+  {
+    id: 7,
+    title: "Affordable and Clean Energy",
+    description: "Ensure access to affordable, reliable, sustainable and modern energy for all.",
+    officialUrl: "https://sdgs.un.org/goals/goal7",
+    youtubeUrl: "https://www.youtube.com/watch?v=placeholder7",
+    memoryHint: "⚡ 7 rays of clean power\nThink: solar, wind, renewable",
+  },
+  {
+    id: 8,
+    title: "Decent Work and Economic Growth",
+    description: "Promote sustained, inclusive and sustainable economic growth, full and productive employment and decent work for all.",
+    officialUrl: "https://sdgs.un.org/goals/goal8",
+    youtubeUrl: "https://www.youtube.com/watch?v=placeholder8",
+    memoryHint: "🏗️ 8 hours of dignified work\nThink: jobs with fairness",
+  },
+  {
+    id: 9,
+    title: "Industry, Innovation and Infrastructure",
+    description: "Build resilient infrastructure, promote inclusive and sustainable industrialization and foster innovation.",
+    officialUrl: "https://sdgs.un.org/goals/goal9",
+    youtubeUrl: "https://www.youtube.com/watch?v=placeholder9",
+    memoryHint: "🏭 9 bricks build progress\nThink: innovation supports society",
+  },
+  {
+    id: 10,
+    title: "Reduced Inequality",
+    description: "Reduce inequality within and among countries.",
+    officialUrl: "https://sdgs.un.org/goals/goal10",
+    youtubeUrl: "https://www.youtube.com/watch?v=placeholder10",
+    memoryHint: "📉 Bring gaps down to zero\nThink: fairness everywhere",
+  },
+  {
+    id: 11,
+    title: "Sustainable Cities and Communities",
+    description: "Make cities and human settlements inclusive, safe, resilient and sustainable.",
+    officialUrl: "https://sdgs.un.org/goals/goal11",
+    youtubeUrl: "https://www.youtube.com/watch?v=placeholder11",
+    memoryHint: "🏙️ 11 homes, one green city\nThink: livable urban life",
+  },
+  {
+    id: 12,
+    title: "Responsible Consumption and Production",
+    description: "Ensure sustainable consumption and production patterns.",
+    officialUrl: "https://sdgs.un.org/goals/goal12",
+    youtubeUrl: "https://www.youtube.com/watch?v=placeholder12",
+    memoryHint: "♻️ 12 → reuse, reduce, rethink\nThink: consume wisely",
+  },
+  {
+    id: 13,
+    title: "Climate Action",
+    description: "Take urgent action to combat climate change and its impacts.",
+    officialUrl: "https://sdgs.un.org/goals/goal13",
+    youtubeUrl: "https://www.youtube.com/watch?v=placeholder13",
+    memoryHint: "🌍 1 planet, 3 warnings\nThink: act now or lose balance",
+  },
+  {
+    id: 14,
+    title: "Life Below Water",
+    description: "Conserve and sustainably use the oceans, seas and marine resources for sustainable development.",
+    officialUrl: "https://sdgs.un.org/goals/goal14",
+    youtubeUrl: "https://www.youtube.com/watch?v=placeholder14",
+    memoryHint: "🐟 14 waves protect oceans\nThink: healthy seas = healthy Earth",
+  },
+  {
+    id: 15,
+    title: "Life on Land",
+    description: "Protect, restore and promote sustainable use of terrestrial ecosystems, sustainably manage forests, combat desertification, and halt and reverse land degradation and halt biodiversity loss.",
+    officialUrl: "https://sdgs.un.org/goals/goal15",
+    youtubeUrl: "https://www.youtube.com/watch?v=placeholder15",
+    memoryHint: "🌳 15 trees, one ecosystem\nThink: protect forests & wildlife",
+  },
+  {
+    id: 16,
+    title: "Peace and Justice Strong Institutions",
+    description: "Promote peaceful and inclusive societies for sustainable development, provide access to justice for all and build effective, accountable and inclusive institutions at all levels.",
+    officialUrl: "https://sdgs.un.org/goals/goal16",
+    youtubeUrl: "https://www.youtube.com/watch?v=placeholder16",
+    memoryHint: "🕊️ 16 pillars of peace\nThink: justice builds trust",
+  },
+  {
+    id: 17,
+    title: "Partnerships for the Goals",
+    description: "Strengthen the means of implementation and revitalize the global partnership for sustainable development.",
+    officialUrl: "https://sdgs.un.org/goals/goal17",
+    youtubeUrl: "https://www.youtube.com/watch?v=placeholder17",
+    memoryHint: "🤝 1 world, 7 continents united\nThink: collaboration wins",
+  },
+];
